@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anexo Energia Solar | Simulação gratuita</title>
+<meta name="claude:search" content="Página de venda de energia solar com vídeo, seções de apresentação e um quiz de qualificação que leva ao WhatsApp. Visual azul-marinho e amarelo, pensado para celular. Landing page para tráfego pago.">
+<meta name="description" content="Energia solar em Visconde do Rio Branco e região. Faça sua simulação gratuita com a sua conta de luz.">
+
+<!-- ================== CONFIGURE AQUI ================== -->
+<script>
+  const CONFIG = {
+    PIXEL_ID: "1234567890123456",   // ID do Pixel da Meta
+    WHATSAPP: "5532998578561",     // 55 + DDD + número, só dígitos
+    VIDEO_ID: "",                  // ID do vídeo no YouTube (vazio = mostra a foto)
+    CONTA_MINIMA_OK: 200           // usado só como referência no texto do quiz
+  };
+</script>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', CONFIG.PIXEL_ID);
+fbq('track', 'PageView');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+  :root{--navy:#0a0b3d;--navy2:#13156b;--amarelo:#f5b700;--azul:#2a8cff;--txt:#1b1c2e;--cinza:#5b5d70;--bg:#f4f5fa}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Poppins,system-ui,sans-serif;color:var(--txt);background:var(--bg);line-height:1.5}
+  .wrap{max-width:600px;margin:0 auto;padding:0 20px}
+  .amarelo{color:var(--amarelo)}
+
+  /* HERO */
+  .hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy) 55%,#1a1350 100%);color:#fff;padding:22px 0 0;overflow:hidden}
+  .logo-img{display:block;height:84px;width:auto}
+  .vid{position:relative;max-width:320px;margin:0 auto 14px;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:9/16;box-shadow:0 8px 24px rgba(10,11,61,.18)}
+  .vid video{width:100%;height:100%;object-fit:cover;display:block}
+  .vid-leg{text-align:center;color:var(--cinza);font-size:14px;margin-bottom:8px}
+  .logo{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:1px}
+  .logo span.sol{width:28px;height:28px;border-radius:50%;background:radial-gradient(circle,#ffd84d 40%,var(--amarelo) 41%,transparent 70%)}
+  .logo small{display:block;font-weight:400;font-size:11px;color:var(--amarelo);letter-spacing:.5px;margin-top:-4px}
+  .tag{display:inline-block;margin:22px 0 12px;font-size:13px;border:1px solid var(--amarelo);color:var(--amarelo);padding:4px 12px;border-radius:99px}
+  h1{font-size:34px;line-height:1.1;font-weight:800}
+  .sub{font-size:17px;margin:14px 0 20px;color:#dfe0f5}
+  .midia{margin:0 -20px;position:relative}
+  .midia img{display:block;width:100%;height:auto}
+  .video{position:relative;padding-top:56.25%;background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .cta{display:block;width:100%;text-align:center;padding:17px;border-radius:99px;background:var(--amarelo);color:var(--navy);font-weight:800;font-size:17px;text-decoration:none;border:0;cursor:pointer;box-shadow:0 6px 18px rgba(245,183,0,.35)}
+  .hero .cta{margin:22px 0 28px}
+
+  section{padding:34px 0 8px}
+  h2{font-size:24px;line-height:1.2;font-weight:800;margin-bottom:16px}
+  .card{background:#fff;border-radius:16px;padding:20px;margin:12px 0;box-shadow:0 2px 10px rgba(10,11,61,.06)}
+
+  .passos .card{display:flex;gap:14px;align-items:flex-start}
+  .num{flex:none;width:36px;height:36px;border-radius:50%;background:var(--navy);color:var(--amarelo);font-weight:800;display:grid;place-items:center}
+  .passos p{color:var(--cinza);font-size:15px}
+  .passos strong{display:block;color:var(--txt)}
+
+  .tipos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .tipos .card{text-align:center;margin:0;padding:16px 8px;font-weight:600;font-size:14px}
+  .tipos .ic{font-size:28px;display:block;margin-bottom:4px}
+
+  .servicos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+  .servicos div{background:var(--navy);color:#fff;border:1px solid var(--amarelo);border-radius:10px;padding:10px 12px;font-size:13px}
+
+  .premio{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:22px;text-align:center}
+  .premio .selo{font-size:36px}
+  .premio strong{color:var(--amarelo);font-size:18px;display:block;margin:6px 0}
+  .premio p{font-size:14px;color:#dfe0f5}
+  .nums{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+  .nums .card{margin:0;text-align:center}
+  .nums b{display:block;font-size:26px;color:var(--navy2)}
+  .nums span{font-size:13px;color:var(--cinza)}
+
+  /* QUIZ */
+  #simulacao{background:var(--navy);color:#fff;padding:36px 0 40px;margin-top:30px}
+  #simulacao h2{margin-bottom:6px}
+  #simulacao .intro{color:#c9cbee;font-size:15px;margin-bottom:18px}
+  .barra{height:6px;background:rgba(255,255,255,.15);border-radius:9px;margin-bottom:18px;overflow:hidden}
+  .barra i{display:block;height:100%;width:0;background:var(--amarelo);transition:width .3s}
+  .q{display:none}.q.ativa{display:block;animation:in .25s ease}
+  @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+  .q p.pergunta{font-weight:600;font-size:18px;margin-bottom:12px}
+  .opt{display:block;width:100%;text-align:left;padding:15px 16px;margin:9px 0;border:1.5px solid rgba(255,255,255,.25);border-radius:12px;background:rgba(255,255,255,.06);color:#fff;font:inherit;font-size:16px;cursor:pointer}
+  .opt:hover,.opt:focus{border-color:var(--amarelo);background:rgba(245,183,0,.12);outline:none}
+  .wpp{background:#25d366;color:#fff;box-shadow:0 6px 18px rgba(37,211,102,.35)}
+  .resultado p{margin-bottom:12px;color:#dfe0f5}
+  .resultado h3{font-size:22px;margin-bottom:10px;color:#fff}
+  .dica{font-size:14px;background:rgba(255,255,255,.08);border-radius:10px;padding:12px;margin-bottom:16px}
+
+  details{background:#fff;border-radius:12px;padding:16px;margin:10px 0;box-shadow:0 2px 10px rgba(10,11,61,.05)}
+  summary{font-weight:600;cursor:pointer}
+  details p{margin-top:10px;color:var(--cinza);font-size:15px}
+
+  footer{background:var(--navy);color:#aeb0d6;text-align:center;font-size:13px;padding:28px 20px 100px}
+  footer a{color:var(--amarelo)}
+
+  .fixo{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(10,11,61,.96);transition:transform .3s;z-index:9}
+  .fixo.esconde{transform:translateY(110%)}
+  .fixo .cta{max-width:560px;margin:0 auto;padding:14px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <img src="logo.png" alt="Anexo Energia Solar" width="79" height="108" class="logo-img">
+
+    <span class="tag">📍 Visconde do Rio Branco e região</span>
+    <h1>Energia solar <span class="amarelo">sem precisar do valor à vista</span></h1>
+    <p class="sub">Faça a simulação gratuita e descubra quanto da sua conta de luz você pode transformar em economia.</p>
+
+    <div class="midia" id="midia">
+      <img src="casa-solar.jpg" alt="Casa com painéis solares no telhado" width="1080" height="475">
+    </div>
+
+    <a href="#simulacao" class="cta" data-scroll>Fazer minha simulação gratuita »</a>
+  </div>
+</header>
+
+<main>
+  <section class="passos">
+    <div class="wrap">
+      <h2>Como funciona</h2>
+      <div class="card"><div class="num">1</div><p><strong>Responda 5 perguntas rápidas</strong>Leva menos de 1 minuto e mostra se energia solar faz sentido para você.</p></div>
+      <div class="card"><div class="num">2</div><p><strong>Envie sua conta de luz no WhatsApp</strong>Nossa equipe analisa seu consumo e seu telhado.</p></div>
+      <div class="card"><div class="num">3</div><p><strong>Receba seu projeto e a simulação</strong>Com a economia estimada e as opções de pagamento, inclusive financiado.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Para quem a gente instala</h2>
+      <div class="tipos">
+        <div class="card"><span class="ic">🏡</span>Residencial</div>
+        <div class="card"><span class="ic">🏢</span>Comercial</div>
+        <div class="card"><span class="ic">🚜</span>Rural</div>
+      </div>
+      <div class="servicos">
+        <div>✔ Projeto de energia solar</div>
+        <div>✔ Instalação do sistema</div>
+        <div>✔ Homologação</div>
+        <div>✔ Manutenção</div>
+        <div>✔ Limpeza de placas</div>
+        <div>✔ Monitoramento</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Quem é a Anexo</h2>
+      <div class="vid"><video src="video-anexo.mp4" poster="capa-anexo.jpg" controls playsinline preload="none" data-nome="Video Apresentacao"></video></div>
+      <p class="vid-leg">Conheça quem vai cuidar do seu projeto ▶</p>
+      <div class="premio">
+        <div class="selo">🏅</div>
+        <strong>Mérito Rio-Branquense 2026</strong>
+        <p>Homenageada pela nossa trajetória e pelo compromisso com Visconde do Rio Branco. Empresa local, com loja na Rua Santo Antônio, 298.</p>
+      </div>
+      <div class="nums" style="grid-template-columns:1fr">
+        <div class="card"><b>6 anos</b><span>de experiência em energia solar</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Equipamento de <span style="color:var(--navy2)">primeira linha</span></h2>
+      <div class="vid"><video src="video-placa.mp4" poster="capa-placa.jpg" controls playsinline preload="none" data-nome="Video Placa"></video></div>
+      <p class="vid-leg">Placas de 620 W com 144 células ▶</p>
+    </div>
+  </section>
+
+  <!-- ================== QUIZ ================== -->
+  <section id="simulacao">
+    <div class="wrap">
+      <h2>Simulação gratuita</h2>
+      <p class="intro">Responda rapidinho para a gente preparar sua análise.</p>
+      <div class="barra"><i id="barra"></i></div>
+
+      <div class="q ativa" data-key="Imóvel">
+        <p class="pergunta">Onde você quer instalar?</p>
+        <button class="opt" data-ok="1">🏡 Casa</button>
+        <button class="opt" data-ok="1">🏢 Comércio / empresa</button>
+        <button class="opt" data-ok="1">🚜 Propriedade rural</button>
+        <button class="opt" data-ok="0" data-motivo="apto">🏙️ Apartamento</button>
+      </div>
+
+      <div class="q" data-key="Conta de luz">
+        <p class="pergunta">Quanto vem sua conta de luz, em média?</p>
+        <button class="opt" data-ok="0" data-motivo="conta">Até R$ 200</button>
+        <button class="opt" data-ok="1">R$ 200 a R$ 400</button>
+        <button class="opt" data-ok="1">R$ 400 a R$ 800</button>
+        <button class="opt" data-ok="1">Acima de R$ 800</button>
+      </div>
+
+      <div class="q" data-key="Imóvel próprio">
+        <p class="pergunta">O imóvel é seu?</p>
+        <button class="opt" data-ok="1">Sim, é próprio</button>
+        <button class="opt" data-ok="1">É da família</button>
+        <button class="opt" data-ok="0" data-motivo="aluguel">Não, é alugado</button>
+      </div>
+
+      <div class="q" data-key="Cidade">
+        <p class="pergunta">Em qual cidade fica o imóvel?</p>
+        <button class="opt" data-ok="1">Visconde do Rio Branco</button>
+        <button class="opt" data-ok="1">Cidade vizinha (região)</button>
+        <button class="opt" data-ok="0" data-motivo="cidade">Outra região</button>
+      </div>
+
+      <div class="q" data-key="Pagamento">
+        <p class="pergunta">Como você prefere pagar?</p>
+        <button class="opt" data-ok="1">Financiado</button>
+        <button class="opt" data-ok="1">À vista</button>
+        <button class="opt" data-ok="1">Quero ver as opções</button>
+      </div>
+
+      <div class="q resultado" id="ok">
+        <h3>✅ Você tem o perfil para energia solar!</h3>
+        <p>Agora é só chamar nossa equipe no WhatsApp. Suas respostas já vão na mensagem.</p>
+        <p class="dica">📄 <strong>Tenha em mãos uma foto da sua última conta de luz</strong>, é com ela que fazemos sua simulação.</p>
+        <a class="cta wpp" id="btnWpp" href="#" target="_blank" rel="noopener">Receber minha simulação no WhatsApp</a>
+      </div>
+
+      <div class="q resultado" id="fora">
+        <h3>Obrigado pelas respostas!</h3>
+        <p id="msgFora"></p>
+        <a class="cta" href="https://instagram.com/anexo_solar" target="_blank" rel="noopener">Acompanhar a Anexo no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Dúvidas frequentes</h2>
+      <details><summary>Preciso ter o valor à vista?</summary><p>Não. O sistema pode ser financiado, e na simulação mostramos as opções de pagamento para o seu caso.</p></details>
+      <details><summary>Meu telhado serve?</summary><p>Não basta pegar sol: orientação, sombra e estrutura precisam ser analisadas. Isso é feito no projeto, antes de qualquer instalação.</p></details>
+      <details><summary>Com energia solar eu fico sem luz em um apagão?</summary><p>No sistema conectado à rede (o mais comum), sim: por segurança ele desliga quando a rede cai. Explicamos tudo na simulação.</p></details>
+      <details><summary>Quem cuida da papelada com a concessionária?</summary><p>A Anexo faz o projeto, a instalação e a homologação junto à concessionária.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <strong style="color:#fff">ANEXO Energia Solar</strong><br>
+  Rua Santo Antônio, 298, loja 01 · Visconde do Rio Branco/MG<br>
+  <a href="https://instagram.com/anexo_solar" target="_blank" rel="noopener">@anexo_solar</a>
+</footer>
+
+<div class="fixo" id="fixo"><a href="#simulacao" class="cta" data-scroll>Fazer simulação gratuita »</a></div>
+
+<script>
+  // Vídeo opcional
+  if (CONFIG.VIDEO_ID) {
+    document.getElementById('midia').innerHTML =
+      `<div class="video"><iframe src="https://www.youtube.com/embed/${CONFIG.VIDEO_ID}?rel=0&playsinline=1" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>`;
+  }
+
+  // Pixel: registra quem dá play nos vídeos (bom para público de remarketing)
+  document.querySelectorAll('video[data-nome]').forEach(v => v.addEventListener('play', () => {
+    if (!v.dataset.ok) { v.dataset.ok = 1; fbq('trackCustom', 'AssistiuVideo', { video: v.dataset.nome }); }
+  }));
+
+  // Botão fixo some quando o quiz está na tela
+  const fixo = document.getElementById('fixo');
+  new IntersectionObserver(([e]) => fixo.classList.toggle('esconde', e.isIntersecting), {threshold:.15})
+    .observe(document.getElementById('simulacao'));
+
+  // Quiz
+  const etapas = [...document.querySelectorAll('#simulacao .q[data-key]')];
+  const respostas = {}; const motivos = []; let i = 0, iniciou = false;
+  const barra = document.getElementById('barra');
+
+  document.querySelectorAll('#simulacao .opt').forEach(b => b.addEventListener('click', () => {
+    if (!iniciou) { iniciou = true; fbq('trackCustom', 'IniciouSimulacao'); }
+    const q = b.closest('.q');
+    respostas[q.dataset.key] = b.textContent.replace(/^[^\wÀ-ú$]+/, '').trim();
+    if (b.dataset.ok === '0') motivos.push(b.dataset.motivo);
+    q.classList.remove('ativa'); i++;
+    barra.style.width = (i / etapas.length * 100) + '%';
+    if (i < etapas.length) etapas[i].classList.add('ativa');
+    else finalizar();
+  }));
+
+  const TEXTO_FORA = {
+    apto: 'Em apartamento a instalação depende do condomínio e do espaço no telhado, então nem sempre é possível.',
+    conta: 'Com uma conta abaixo de R$ 200, o investimento costuma demorar mais para se pagar.',
+    aluguel: 'Em imóvel alugado, a instalação depende da autorização do proprietário.',
+    cidade: 'No momento atendemos Visconde do Rio Branco e cidades da região.'
+  };
+
+  function finalizar() {
+    const params = { ...respostas, content_name: 'Simulacao Energia Solar' };
+    if (motivos.length === 0) {
+      // Só quem está no perfil gera "Lead": é este evento que a campanha deve otimizar
+      fbq('track', 'Lead', params);
+      const msg = 'Olá! Vim pelo site e quero minha simulação gratuita de energia solar.\n\n' +
+        Object.entries(respostas).map(([k, v]) => `• ${k}: ${v}`).join('\n');
+      document.getElementById('btnWpp').href = `https://wa.me/${CONFIG.WHATSAPP}?text=${encodeURIComponent(msg)}`;
+      document.getElementById('ok').classList.add('ativa');
+    } else {
+      fbq('trackCustom', 'LeadForaDoPerfil', params);
+      document.getElementById('msgFora').textContent =
+        motivos.map(m => TEXTO_FORA[m]).join(' ') + ' Siga a gente no Instagram para dicas de economia de energia.';
+      document.getElementById('fora').classList.add('ativa');
+    }
+  }
+
+  document.getElementById('btnWpp').addEventListener('click', () => fbq('track', 'Contact'));
+</script>
+</body>
+</html>
